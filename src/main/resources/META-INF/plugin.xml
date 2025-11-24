@@ -1,9 +1,9 @@
 <!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
     <!-- Unique identifier of the plugin. It should be FQN. It cannot be changed between the plugin versions. -->
-    <id>io.github.luons.api-mediator-idea</id>
+    <id>io.github.luons.api-mediator</id>
 
-    <name>Api-Mediator-Idea</name>
+    <name>Api-Mediator</name>
     <idea-version since-build="222" until-build="252.*"/>
     <vendor email="suwensen@126.com" url="https://gitee.com/suwensen/api-mediator">api-mediator</vendor>
 
@@ -73,8 +73,8 @@
     <extensions defaultExtensionNs="com.intellij">
 
         <!-- region Tool window -->
-        <toolWindow id="AI Assistant" anchor="right" factoryClass="io.github.luons.idea.window.AIToolWindowFactory"/>
-
+        <!--<toolWindow id="AI Assistant" anchor="right" factoryClass="io.github.luons.idea.window.AIToolWindowFactory"/>
+-->
         <!-- config -->
         <projectService serviceImplementation="io.github.luons.idea.config.ProjectConfigService"/>
 
