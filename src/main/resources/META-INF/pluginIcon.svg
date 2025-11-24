@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+    <!-- 背景圆形 -->
+    <circle cx="100" cy="100" r="90" fill="#f5f7fa" stroke="#e1e4e8" stroke-width="2"/>
+
+    <!-- 中心中介者六边形 -->
+    <polygon points="100,40 145,65 145,135 100,160 55,135 55,65" fill="#4285f4" stroke="#3367d6" stroke-width="2"/>
+
+    <!-- 中心图标 - 管道符号 -->
+    <rect x="70" y="92" width="60" height="16" fill="white" rx="2"/>
+    <path d="M60,100 L70,100 M130,100 L140,100" stroke="white" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- 四个API节点 -->
+    <!-- 上 -->
+    <rect x="85" y="15" width="30" height="20" rx="3" fill="#34a853" stroke="#2a8644" stroke-width="1.5"/>
+    <text x="100" y="30" font-family="Arial, sans-serif" font-size="8" fill="white" text-anchor="middle">API</text>
+
+    <!-- 右 -->
+    <rect x="165" y="85" width="30" height="20" rx="3" fill="#ea4335" stroke="#c62828" stroke-width="1.5"/>
+    <text x="180" y="100" font-family="Arial, sans-serif" font-size="8" fill="white" text-anchor="middle">API</text>
+
+    <!-- 下 -->
+    <rect x="85" y="165" width="30" height="20" rx="3" fill="#fbbc05" stroke="#f9a825" stroke-width="1.5"/>
+    <text x="100" y="180" font-family="Arial, sans-serif" font-size="8" fill="white" text-anchor="middle">API</text>
+
+    <!-- 左 -->
+    <rect x="5" y="85" width="30" height="20" rx="3" fill="#9c27b0" stroke="#7b1fa2" stroke-width="1.5"/>
+    <text x="20" y="100" font-family="Arial, sans-serif" font-size="8" fill="white" text-anchor="middle">API</text>
+
+    <!-- 连接线 -->
+    <path d="M100,60 L100,35" stroke="#cbd2d9" stroke-width="1.5" stroke-dasharray="4,2"/>
+    <path d="M125,75 L165,90" stroke="#cbd2d9" stroke-width="1.5" stroke-dasharray="4,2"/>
+    <path d="M100,140 L100,165" stroke="#cbd2d9" stroke-width="1.5" stroke-dasharray="4,2"/>
+    <path d="M75,125 L35,110" stroke="#cbd2d9" stroke-width="1.5" stroke-dasharray="4,2"/>
+
+    <!-- 图标标题 - 移至中心 -->
+    <text x="100" y="130" font-family="Arial, sans-serif" font-size="8" fill="white" text-anchor="middle" font-weight="bold">API Mediator</text>
+</svg>
